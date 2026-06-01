@@ -1,0 +1,11 @@
+
+version: 2
+
+sources:
+  - name: seeds
+    description: "CSV seed files loaded into the database"
+    tables:
+      - name: raw_customers
+        description: "Customer information including signup date, country, and segment"
+      - name: raw_transactions
+        description: "Transaction records with amount, currency, type, and date"
