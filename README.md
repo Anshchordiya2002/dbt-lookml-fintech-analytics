@@ -52,7 +52,8 @@ File Structure:
     ├── raw_customers.csv
     └── raw_transactions.csv
 
-Author
-Ansh Chordiya 
+## Author
+**Ansh Chordiya** 
 
-LinkedIn | GitHub
+[LinkedIn](https://www.linkedin.com/in/anshchordiya) 
+[GitHub](https://github.com/anshchordiya)
